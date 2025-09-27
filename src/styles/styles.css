@@ -1,0 +1,133 @@
+html {
+    background-color: #242424;
+}
+
+.mainBody {
+    width: 100vw;
+    height: 100vh;
+}
+
+.fixedHeader {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: #242424;
+    display: flex;
+    align-items: center;
+
+}
+
+h2 {
+    margin-bottom: 1rem;
+}
+
+.fixedHeader h1 {
+    margin: 1rem auto;
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 2rem;
+}
+
+.fixedHeader button {
+    margin-right: 1rem;
+    background-color: #075B0D;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+input {
+    background-color: white;
+    margin-bottom: 1rem;
+    margin-right: 1rem;
+    color: black;
+}
+
+label {
+    margin-right: 0.2rem;
+}
+
+.line {
+    height: 1px;
+    width: 100%;
+    background-color: white;
+    margin: 2rem auto;
+}
+
+.listDiv {
+    display: flex;
+    margin-bottom: 2rem;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 0 0.75rem;
+}
+
+.listDiv:not(:last-child) {
+    margin-bottom: 3rem;
+}
+
+.h2Div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0.75rem;
+}
+
+.jobR {
+    background-color: white;
+    height: 200px;
+    width: 400px;
+    color: black;
+}
+
+.jobRdiv {
+    display: flex;
+    align-items: flex-start;
+}
+
+.add {
+    background-color: #178BDE;
+    font-size: 0.9rem;
+}
+
+.remove {
+    background-color: #c80202;
+    font-size: 0.9rem;
+}
+
+span {
+    margin-left: -1rem;
+}
+
+.previewHeader {
+    background-color: #0B8DF8;
+}
+
+.previewLine {
+    background-color: #0B8DF8;
+    height: 1px;
+    width: 100vw;
+    margin: 1rem 0;
+}
+
+section {
+    color: black;
+}
+
+.previewH2 {
+    margin-bottom: 0;
+    padding: 0 0.75rem;
+}
+
+.previewLDiv {
+    padding: 0 0.75rem;
+}
+
+.name {
+    font-size: 2.4rem;
+}
+
+button {
+    padding: 0.5rem 1.75rem;
+    border-radius: 20px;
+}
